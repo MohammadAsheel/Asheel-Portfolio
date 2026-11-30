@@ -13,10 +13,10 @@ draft: false
 Open `src/lib/site.ts`. The name, description, author, and profile links all live there:
 
 ```ts
-export const SITE_NAME = 'Portfolio';
+export const SITE_NAME = 'asheelmhd';
 export const AUTHOR_NAME = 'Mohammad Asheel';
 export const SITE_DESCRIPTION = 'A portfolio for showcasing my work and skills.';
-export const SITE_URL = 'https://example.com';
+export const SITE_URL = 'https://asheelmhd.vercel.app/';
 ```
 
 Change these and the header, footer, page titles, RSS feed, and search metadata follow. The letter in the header logo comes from the first character of `SITE_NAME`.
