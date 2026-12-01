@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /404
 
-Sitemap: https://asheel.vercel.app/sitemap.xml
+Sitemap: https://asheelmhd.vercel.app/sitemap.xml

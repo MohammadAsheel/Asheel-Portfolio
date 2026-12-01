@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://asheel.vercel.app"><img src="https://img.shields.io/badge/Live_Site-asheel.vercel.app-C85A17?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Site" /></a>
+  <a href="https://asheelmhd.vercel.app"><img src="https://img.shields.io/badge/Live_Site-asheelmhd.vercel.app-C85A17?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Site" /></a>
   <a href="https://github.com/MohammadAsheel"><img src="https://img.shields.io/badge/GitHub-MohammadAsheel-1E1E1E?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="https://www.linkedin.com/in/asheel-mohammad-a99034327/"><img src="https://img.shields.io/badge/LinkedIn-Asheel_Mohammad-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:mohammadasheel1@gmail.com"><img src="https://img.shields.io/badge/Email-mohammadasheel1%40gmail.com-D9381E?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
@@ -100,8 +100,8 @@ A cybersecurity project focused on identifying web application vulnerabilities a
 Clone the repository and install dependencies:
 
 ```sh
-git clone https://github.com/MohammadAsheel/asheel-portfolio.git
-cd asheel-portfolio
+git clone https://github.com/MohammadAsheel/Asheel-Portfolio.git
+cd Asheel-Portfolio
 npm install
 ```
 
@@ -123,7 +123,7 @@ npm run format:check  # Verify Prettier code style
 - **Email**: [mohammadasheel1@gmail.com](mailto:mohammadasheel1@gmail.com)
 - **LinkedIn**: [linkedin.com/in/asheel-mohammad-a99034327](https://www.linkedin.com/in/asheel-mohammad-a99034327/)
 - **GitHub**: [github.com/MohammadAsheel](https://github.com/MohammadAsheel)
-- **Portfolio**: [asheel.vercel.app](https://asheel.vercel.app)
+- **Portfolio**: [asheelmhd.vercel.app](https://asheelmhd.vercel.app)
 
 ---
 
