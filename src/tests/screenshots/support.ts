@@ -19,7 +19,8 @@ async function freezeParticleAnimations(page: Page): Promise<void> {
     };
     const animations: Animation[] = document.getAnimations();
     const settlingAnimations: Animation[] = animations.filter(
-      (animation: Animation) => !isParticleAnimation(animation),
+      (animation: Animation) =>
+        !isParticleAnimation(animation) && animation.effect?.getTiming().iterations !== Infinity,
     );
     await Promise.all(settlingAnimations.map((animation: Animation) => animation.finished.catch(() => undefined)));
     animations.filter(isParticleAnimation).forEach((animation: Animation): void => {
